@@ -1,0 +1,23 @@
+{
+  "name": "restful-api",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/pagarsahil1-ka/backend-development#readme",
+  "bugs": {
+    "url": "https://github.com/pagarsahil1-ka/backend-development/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pagarsahil1-ka/backend-development.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "api.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
